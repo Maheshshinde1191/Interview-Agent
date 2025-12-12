@@ -1,0 +1,55 @@
+# Production Docker Compose Override
+# Copy this file to docker-compose.override.yml and customize with your values
+# OR use docker-compose -f docker-compose.yml -f docker-compose.prod.yml up
+
+version: '3.8'
+
+services:
+  teams-bot:
+    environment:
+      # ElevenLabs TTS Settings
+      - ELEVENLABS_API_KEY=sk_your_elevenlabs_api_key_here
+      - ELEVENLABS_VOICE_ID=ogSj7jM4rppgY9TgZMqW
+      
+      # Groq AI Settings
+      - GROQ_API_KEY=gsk_your_groq_api_key_here
+      
+      # API Settings
+      - API_BASE_URL=https://preview.interviewninja.app/api
+      - API_COOKIE_JSESSIONID=your_session_cookie_here
+      
+      # Azure Communication Services
+      - ACS_CONNECTION_STRING=endpoint=https://your-acs-resource.india.communication.azure.com/;accesskey=your_access_key
+      - ACS_ENDPOINT=https://your-acs-resource.india.communication.azure.com
+      - ACS_CALLBACK_URI=https://your-domain.com/api/acs/events
+      
+      # Azure Active Directory
+      - AZURE_AD_CLIENT_ID=your_azure_ad_client_id
+      - AZURE_AD_CLIENT_SECRET=your_azure_ad_client_secret
+      - AZURE_AD_TENANT_ID=your_azure_ad_tenant_id
+      
+      # Graph API
+      - GRAPH_API_CALLBACK_URI=https://your-domain.com/api/calls/events
+      
+      # Teams Bot
+      - TEAMS_BOT_CALLBACK_URI=https://your-domain.com/api/teams/events
+      
+      # Azure Speech Services
+      - AZURE_SPEECH_KEY=your_azure_speech_key
+      - AZURE_SPEECH_REGION=centralindia
+      - AZURE_TTS_VOICE=en-IN-AartiIndicNeural
+      - AZURE_STT_LANGUAGE=en-IN
+      
+      # Azure OpenAI
+      - AZURE_OPENAI_API_KEY=your_azure_openai_key
+      - AZURE_OPENAI_ENDPOINT=https://your-openai-resource.cognitiveservices.azure.com/
+      - AZURE_OPENAI_DEPLOYMENT_NAME=gpt-35-turbo
+      
+      # Regular OpenAI
+      - OPENAI_API_KEY=your_openai_key
+      - OPENAI_ENDPOINT=https://your-openai-endpoint.openai.azure.com/
+      - OPENAI_DEPLOYMENT_NAME=your_deployment_name
+      
+      # Logging
+      - LOG_LEVEL=INFO
+      - APP_INSIGHTS_KEY=your_app_insights_key

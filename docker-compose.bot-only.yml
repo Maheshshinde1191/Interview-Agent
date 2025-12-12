@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  teams-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - "./logs:/app/logs"
+    environment:
+      - DISPLAY=:99
+      - WEB_APP_URL=http://host.docker.internal:5174
+      - PULSE_RUNTIME_PATH=/tmp/pulse
+    network_mode: "host"
+    privileged: true
+    init: true

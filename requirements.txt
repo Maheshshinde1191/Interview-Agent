@@ -1,0 +1,31 @@
+# Browser automation
+selenium>=4.20.0
+# driver is provided by system packages in the container
+
+# HTTP requests
+requests>=2.32.0
+requests-toolbelt>=1.0.0
+
+# Audio processing
+# Using system ffmpeg and PulseAudio tools; no Python audio libs needed
+
+# Core numerical utils (used lightly)
+numpy>=1.26.0
+
+# Azure Speech Services
+azure-cognitiveservices-speech>=1.40.0
+
+# Realtime + logging
+websocket-client>=1.8.0
+loguru>=0.7.2
+
+# Env + JSON
+python-dotenv>=1.0.1
+ujson>=5.10.0
+
+# AI evaluation (optional)
+openai>=1.0.0
+groq>=0.4.0
+
+# PDF generation
+reportlab>=4.0.0

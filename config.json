@@ -1,0 +1,102 @@
+﻿{
+  "greeting_text": "Hello, I am your interview assistant and will be conducting today's technical interview.",
+  "leave_after_seconds": 1800,
+  "interview_mode": true,
+  "use_mock_data": true,
+  "enable_chat": false,
+  "web_app_url": "http://localhost:5174",
+  "bot_settings": {
+    "name": "MyTeamsBot",
+    "whisper_model": "base",
+    "selenium_browser": "chrome",
+    "log_level": "INFO"
+  },
+  "elevenlabs_settings": {
+    "api_key": "${ELEVENLABS_API_KEY}",
+    "voice_id": "${ELEVENLABS_VOICE_ID}",
+    "stability": 0.7,
+    "similarity_boost": 0.8,
+    "timeout": 15,
+    "max_retries": 1
+  },
+  "audio_settings": {
+    "pulse_server": "tcp:host.docker.internal:4713",
+    "alsa_card": "default",
+    "recording_timeout": 10,
+    "min_audio_size_kb": 5,
+    "sample_rate": 16000,
+    "channels": 1
+  },
+  "whisper_settings": {
+    "language": "en",
+    "temperature": 0,
+    "min_words_threshold": 15
+  },
+  "groq_settings": {
+    "api_key": "${GROQ_API_KEY}",
+    "model": "llama-3.1-70b-versatile"
+  },
+  "api_settings": {
+    "base_url": "${API_BASE_URL}",
+    "cookie_jsessionid": "${API_COOKIE_JSESSIONID}"
+  },
+  "web_Config": {
+    "ACS_CONNECTION_STRING": "${ACS_CONNECTION_STRING}",
+    "autoJoin": true
+  },
+  "azure_ad": {
+    "client_id": "${AZURE_AD_CLIENT_ID}",
+    "client_secret": "${AZURE_AD_CLIENT_SECRET}",
+    "tenant_id": "${AZURE_AD_TENANT_ID}"
+  },
+  "graph_api": {
+    "enabled": true,
+    "callback_uri": "${GRAPH_API_CALLBACK_URI}",
+    "temperature": 0.1
+  },
+  "acs": {
+    "enabled": true,
+    "connection_string": "${ACS_CONNECTION_STRING}",
+    "endpoint": "${ACS_ENDPOINT}",
+    "callback_uri": "${ACS_CALLBACK_URI}"
+  },
+  "teams_bot": {
+    "enabled": true,
+    "auto_join": true,
+    "callback_uri": "${TEAMS_BOT_CALLBACK_URI}"
+  },
+  "speech": {
+    "subscription_key": "${AZURE_SPEECH_KEY}",
+    "service_region": "${AZURE_SPEECH_REGION}",
+    "tts_voice": "${AZURE_TTS_VOICE}",
+    "stt_language": "${AZURE_STT_LANGUAGE}",
+    "audio_format": "riff-16khz-16bit-mono-pcm"
+  },
+  "azure_openai": {
+    "api_key": "${AZURE_OPENAI_API_KEY}",
+    "endpoint": "${AZURE_OPENAI_ENDPOINT}",
+    "deployment_name": "${AZURE_OPENAI_DEPLOYMENT_NAME}",
+    "api_version": "2024-12-01-preview",
+    "temperature": 0.1
+  },
+  "openai": {
+    "api_key": "${OPENAI_API_KEY}",
+    "endpoint": "${OPENAI_ENDPOINT}",
+    "deployment_name": "${OPENAI_DEPLOYMENT_NAME}",
+    "api_version": "2021-04-30",
+    "temperature": 0.1
+  },
+  "bot": {
+    "name": "AI Teams Interview Bot",
+    "enable_chat": false,
+    "question_timeout": 180,
+    "answer_timeout": 45,
+    "min_response_words": 15,
+    "max_retries": 3,
+    "max_wait_time_minutes": 3
+  },
+  "logging": {
+    "level": "${LOG_LEVEL}",
+    "app_insights_key": "${APP_INSIGHTS_KEY}"
+  }
+}

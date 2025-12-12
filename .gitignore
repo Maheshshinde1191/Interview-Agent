@@ -1,0 +1,100 @@
+# Sensitive configuration files (generated at runtime)
+config.runtime.json
+config.template.tmp
+config.template.backup
+.env
+docker-compose.override.yml
+
+# Note: config.json is the template (safe to commit) - contains ${VARIABLE} placeholders
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+docker-volumes/
+
+# Test outputs
+test_outputs/
+
+# Audio files
+*.wav
+*.mp3
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+*.coverage
+.coverage*
+htmlcov/
+venv/
+.venv/
+.env
+.env.*
+
+# Node / Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+web/.cache/
+
+# Logs & runtime
+logs/
+result/
+audio_output/
+*.log
+*.pid
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Docker artifacts
+*.tar
+
+# Temporary & test artifacts
+test_outputs/
+coverage/
+.cache/
+
+# Build
+build/
+dist/
+
+# Generated config (runtime)
+config.runtime.json
+
+# Misc
+*.tmp
+
+# Temporary files
+*.tmp
+*.temp

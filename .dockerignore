@@ -1,0 +1,30 @@
+__pycache__/ 
+logs/ 
+audio/ 
+audio_output/ 
+web/node_modules/ 
+web/.vite/ 
+.venv/
+*.pyc 
+*.pyo 
+*.pyd 
+*.zip 
+*.log 
+*.wav 
+*.mp3 
+# Exclude test files and reports
+test_*/
+**/test_*.py
+**/test_outputs/
+run_tests.py
+response of all api.txt
+finalWorking.zip 
+*.ps1 
+scripts/test_*.sh 
+*test*/ 
+README_WEB_INTEGRATION.md 
+AUDIO_FIX_GUIDE.md 
+AZURE_SPEECH_INTEGRATION.md 
+IMPLEMENTATION_SUMMARY.md 
+CURRENT_STATUS.md 
+FIXED_POWERSHELL_ISSUES.md 
